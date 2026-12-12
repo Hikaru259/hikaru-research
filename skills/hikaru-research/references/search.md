@@ -1,8 +1,8 @@
-# Tìm kiếm không phụ thuộc nhà cung cấp
+# Provider-independent search
 
-Lập ma trận câu hỏi × loại nguồn. Tìm bằng ngôn ngữ địa phương và tiếng Anh nếu giúp mở rộng độ phủ; giữ thuật ngữ gốc, từ đồng nghĩa và đơn vị đo. Không dịch tên sản phẩm thành từ khóa khác nghĩa.
+Map questions to source types. Search in the relevant local language and in English when that improves coverage. Keep original terms, synonyms, and units. Do not translate product names into terms with a different meaning.
 
-1. Tìm tổng quan để nhận diện từ khóa, sau đó lần ngược đến dữ liệu, bài gốc hoặc báo cáo chính thức. Lần xuôi theo các trích dẫn để tìm phản biện và cập nhật.
-2. Mỗi nhánh có lượt tìm đối nghịch: tên can thiệp + `null result`, `failed replication`, `criticism`, `adverse effects`, `postmortem` hoặc từ tương đương. Không coi không tìm thấy là chứng minh không tồn tại.
-3. Mở trang dự định dẫn; snippet chỉ dùng định hướng. Ghi phần, bảng, trang hoặc đoạn chứa bằng chứng. Nếu chỉ xem được tóm tắt, ghi rõ và tránh suy luận về phương pháp không hiển thị.
-4. Khi kết quả lặp lại, đổi truy vấn, nguồn hoặc ngôn ngữ trước khi dừng. Nhật ký: ngày | cơ sở dữ liệu | truy vấn | bộ lọc | số kiểm tra | số giữ | lý do loại | giới hạn. Không chế số lượng nếu công cụ không cho biết.
+1. Start with overviews to identify terminology, then trace claims back to the underlying data, original study, or official report. Follow citations forward to find critiques and updates.
+2. Search for counterevidence in each branch using the intervention or subject name with terms such as `null result`, `failed replication`, `criticism`, `adverse effects`, `postmortem`, or their equivalents. A search miss does not prove absence.
+3. Open every page you intend to cite; snippets are leads only. Note the section, table, page, or passage that supports the claim. If only the abstract is available, say so and avoid inferring methods that were not visible.
+4. If results repeat, change the query, source, or language before stopping. Log date, database, query, filters, number screened and retained, exclusion reasons, and limitations. Do not invent counts the tools did not provide.

@@ -1,7 +1,7 @@
-# Trải nghiệm cộng đồng
+# Community evidence
 
-Chọn nền tảng, ngôn ngữ, giai đoạn và phiên bản sản phẩm trước khi lấy ví dụ. Tìm cả người mới, người dùng lâu năm, người bỏ dùng và người báo thất bại. Không chỉ chọn bài nhiều tương tác.
+Choose platforms, languages, timeframe, and product versions before sampling. Seek newcomers, longtime users, people who stopped using the product, and people who report failures. Do not sample only popular posts.
 
-Ghi liên kết công khai, ngày, bối cảnh sử dụng và dấu hiệu trải nghiệm trực tiếp. Tách kể lại, nội dung tài trợ, tiếp thị liên kết và bài sao chép. Không cáo buộc thao túng nếu chỉ có dấu hiệu. Ẩn thông tin nhận dạng không cần thiết; không trích nội dung nhóm kín ra ngoài.
+Record public links, dates, usage context, and indicators of firsthand experience. Separate hearsay, sponsored content, affiliate marketing, and copied posts. Treat signs of manipulation as signals, not proof. Omit unnecessary identifying information and do not share private-group content outside the group.
 
-Nhóm theo chủ đề, giữ trường hợp ngược chiều. Nếu đếm, nêu rõ mẫu số là bài, chủ đề hay người và cách khử trùng. Không biến tỷ lệ trong diễn đàn thành tỷ lệ dân số. Dùng quan sát để xác định vấn đề cần kiểm tra, không chứng minh hiệu quả nhân quả.
+Group observations by theme and retain contrary cases. If counting, specify whether the denominator is posts, threads, or individuals and explain deduplication. Do not generalize forum proportions to a population. Use observations to identify questions worth testing, not to prove causal effects.

@@ -1,35 +1,37 @@
 # Hikaru Research
 
-Bộ kỹ năng nghiên cứu đa nguồn bằng tiếng Việt. Một điểm vào `hikaru-research`, năm mô-đun đọc theo nhu cầu và ba mẫu để truy lại từng kết luận. Không cần cài bảy skill khác, không yêu cầu API riêng. Không có dữ liệu trực tuyến nếu agent không có công cụ truy cập nguồn.
+English · [Tiếng Việt](README.vi.md)
 
-## Sử dụng
+An evidence-based research skill for AI agents. It provides one entry point, five on-demand references, and three templates for tracing conclusions back to evidence. The skill instructions are in English. The report follows the language you request, or the language of your question by default. Search languages are chosen for source coverage.
 
-Sao chép nguyên thư mục [skills/hikaru-research](skills/hikaru-research) vào thư mục skill của agent rồi làm mới danh mục. Với máy hỗ trợ Skills CLI và có quyền đọc repo GitHub sau khi đăng:
+## Install and use
+
+Copy the entire [skills/hikaru-research](skills/hikaru-research) directory into your agent's skill directory and refresh its skill list. If your agent supports the Skills CLI:
 
 ```sh
 npx skills add Hikaru259/hikaru-research --skill hikaru-research
 ```
 
-Trong giao diện có hỗ trợ lệnh slash, thử các yêu cầu sau. Nếu không, gọi tên skill trong lời nhắn. Các cờ chỉ mô tả độ sâu cho agent, không phải tùy chọn của một phần mềm dòng lệnh.
+Use the examples below on hosts that support slash commands. Otherwise, ask the agent to use `hikaru-research` by name. The flags guide research depth; they are not shell options.
 
 ```text
-/hikaru-research --quick Đối chiếu hai báo cáo doanh thu này, có dùng chung mẫu số không?
-/hikaru-research --deep So sánh phản hồi của người học với thí nghiệm về ghi nhớ khi dùng flashcard. Tìm nguồn Việt và Anh.
-/hikaru-research --rigorous Đánh giá hiệu quả của tuần làm việc 4 ngày. Tách số giờ, năng suất, tỷ lệ nghỉ việc. Xuất báo cáo và hai bảng CSV.
+/hikaru-research --quick Do these revenue reports use the same denominator?
+/hikaru-research --deep Compare flashcard users' experiences with retention experiments. Search in English and Vietnamese.
+/hikaru-research --rigorous Assess the four-day workweek. Separate hours worked, productivity, and employee turnover. Produce a report and two CSVs.
 ```
 
-| Mức | Khi dùng | Đầu ra |
+| Mode | Use when | Output |
 |---|---|---|
-| quick | Quyết định hẹp | Kết luận, nguồn, giới hạn |
-| deep (mặc định) | Đối chiếu nhiều góc nhìn | Bảng nhận định, nguồn, mâu thuẫn |
-| rigorous | Kết luận cần kiểm tra lại | Thêm tiêu chí chọn, nhật ký tìm kiếm, kiểm tra ngược và trạng thái đánh giá độc lập |
+| quick | The question is narrow | Short answer, sources, and limitations |
+| deep (default) | Multiple perspectives need checking | Evidence table with claims, sources, and disagreements |
+| rigorous | The conclusion needs an audit trail | Adds search criteria, a log, source checks, and review status |
 
-## Cách đọc kết quả
+## Read the evidence
 
-Ví dụ giả định: một khảo sát được ba báo đăng lại vẫn chỉ có một nhóm dữ liệu. Mã S chỉ tài liệu, G chỉ nhóm dữ liệu, C chỉ nhận định. Các mã trong mỗi ô CSV phân tách bằng `;`. Không tự nhận đã đọc bản gốc nếu chỉ được cấp đoạn trích. Xem [hướng dẫn](skills/hikaru-research/SKILL.md) và [mẫu báo cáo](skills/hikaru-research/assets/report.md).
+One survey reported by three outlets is still one data group. S identifies a source document, G a data group, and C a claim. Separate multiple IDs in a CSV cell with `;`. Distinguish source text you actually read from material supplied in the request. See the [skill instructions](skills/hikaru-research/SKILL.md) and the [report template](skills/hikaru-research/assets/report.md).
 
-Quy trình không thay thế chuyên gia, không tự chạy lại thí nghiệm và không bảo đảm đã tìm hết tài liệu. Không gửi tài liệu riêng tư cho dịch vụ ngoài. Để kiểm tra cấu trúc gói, chạy `python tests/check.py` với Python 3.9+; không cần mạng. Kiểm thử hành vi thủ công: [tình huống](tests/scenarios.md).
+No extra skills or dedicated API are required. Live research requires access to source tools. The workflow does not rerun experiments, replace expert judgment, or guarantee comprehensive coverage. Do not send private material to external services. Run `python tests/check.py` (Python 3.9+, offline) for package checks. See the [behavior scenarios](tests/scenarios.md) for manual checks.
 
-## Nguồn cảm hứng
+## Credits
 
-Hướng dẫn được viết mới bằng tiếng Việt, không đóng gói mã hay skill của bên thứ ba. Tham khảo phương pháp của [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills) (literature-review, scientific-critical-thinking, market-research-reports), [Tavily](https://github.com/tavily-ai/skills) (chia câu hỏi và tìm nguồn), [Anthropic](https://github.com/anthropics/knowledge-work-plugins) (tổng hợp và khử trùng), [Last30Days](https://github.com/mvanhorn/last30days-skill) (cộng đồng) và [ECC](https://github.com/affaan-m/ECC) (phản chứng và quyết định).
+The instructions were written for this project and do not bundle third-party code or skills. Methods draw on [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills) (literature reviews, critical assessment, market reports), [Tavily](https://github.com/tavily-ai/skills) (question decomposition and search), [Anthropic](https://github.com/anthropics/knowledge-work-plugins) (synthesis and deduplication), [Last30Days](https://github.com/mvanhorn/last30days-skill) (community research), and [ECC](https://github.com/affaan-m/ECC) (counterevidence and decision-making).

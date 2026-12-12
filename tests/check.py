@@ -20,6 +20,9 @@ for name, key, width in [('sources', 'source_id', 13), ('claims', 'claim_id', 9)
     with (p / 'assets' / (name + '.csv')).open(encoding='utf8', newline='') as f:
         columns = next(csv.reader(f))
         assert columns[0] == key and len(set(columns)) == len(columns) == width
-for href in re.findall(r'\]\(([^)]+)\)', (root / 'README.md').read_text(encoding='utf8')):
-    assert href.startswith('https://') or (root / href).exists()
-print('PASS: metadata subset, 3 modes, 8 linked resources, CSV schemas, README local links')
+for name, other in [('README.md', 'README.vi.md'), ('README.vi.md', 'README.md')]:
+    hrefs = re.findall(r'\]\(([^)]+)\)', (root / name).read_text(encoding='utf8'))
+    assert other in hrefs
+    for href in hrefs:
+        assert href.startswith('https://') or (root / href).exists()
+print('PASS: metadata subset, 3 modes, 8 linked resources, CSV schemas, bilingual README links')

@@ -1,7 +1,7 @@
-# Báo cáo thực địa và thị trường
+# Field and market reports
 
-Tìm báo cáo gốc, hồ sơ công bố, thống kê công, khảo sát có phương pháp và cả dự án thất bại. Tách tuyên bố nhà cung cấp khỏi đánh giá độc lập. Ghi nguồn tài trợ, tiêu chí chọn ca, thay đổi đồng thời và điều kiện có thể áp dụng sang đối tượng khác.
+Look for original reports, regulatory filings or other disclosures, official statistics, surveys with documented methods, and failed projects. Separate vendor claims from independent evaluations. Record funding, case selection, concurrent changes, and conditions that affect whether findings transfer to other settings.
 
-Trước khi so số, chuẩn hóa địa bàn, kỳ, mẫu số, tiền tệ, năm giá, sản lượng hay doanh thu, tổng hay ròng. Kiểm tra nguồn dữ liệu đứng sau các bên tổng hợp. Nếu không quy đổi được, trình bày cạnh nhau với lý do thay vì lấy trung bình.
+Before comparing figures, align geography, period, denominator, currency, price year, volume versus revenue, and gross versus net. Trace aggregators to their underlying data. When figures cannot be harmonized, show them side by side with the reason instead of averaging them.
 
-Với ước tính, ghi công thức, đầu vào kèm mã S, đơn vị và giả định; thử kịch bản thấp/cơ sở/cao cho biến nhạy nhất. Kiểm tra bằng phương pháp thứ hai nếu có. Ví dụ: tỷ lệ tăng từ 20% lên 25% là +5 điểm phần trăm hoặc +25% tương đối. Không nhầm dự báo với số đã quan sát.
+For estimates, record the formula, inputs with source IDs (S), units, and assumptions. Test low, base, and high scenarios for the most sensitive variable. Cross-check with a second method when possible. For example, an increase from 20% to 25% is 5 percentage points or 25% relative. Do not present forecasts as observed figures.
