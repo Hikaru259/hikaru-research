@@ -20,7 +20,7 @@ Read the task after the skill name. Mode flags are text instructions, not shell 
 Apply these defaults only when external lookup is allowed. Respect requested sources, privacy, access controls and budget.
 
 - Use native Web Search for broad discovery across requested languages, including dissenting accounts.
-- Use Firecrawl MCP for focused extraction from key public originals. Start with `alexandria_library_search` for source guidance, then retrieve the relevant pages. Avoid bulk crawling when a few pages suffice.
+- Use Firecrawl MCP for focused extraction from key public originals via `firecrawl_search` and `firecrawl_scrape` (use `alexandria_library_search` only when the active Firecrawl endpoint supports Alexandria). Avoid bulk crawling when a few pages suffice.
 - For community research, use Agent Reach to sample relevant public posts or comments on supported platforms alongside web results. Check for a mounted MCP first, otherwise follow the local `agent-reach` skill for read-only CLI access. Check body text and comments separately. Before declaring a regional gap, try another permitted public source in that language. Respect blocks and rate limits. Never install channels or log in automatically.
 - Compare results across tools by original URL and underlying evidence. Count one post retrieved three ways once. Cite the original and flag missing text, conflicting accounts or uncertain geography.
 - In every answer include a short coverage note naming tools actually used and what they retrieved. Distinguish failed attempts from successful reads and explain skipped defaults briefly. Tool discovery or reading skill instructions alone does not count as use.
